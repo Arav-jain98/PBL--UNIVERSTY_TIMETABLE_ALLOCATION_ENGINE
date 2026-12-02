@@ -1,0 +1,51 @@
+course_id,course_name,faculty_id,student_group,students,duration
+101,C Programming,1,1,58,1
+102,Engineering Mathematics I,2,1,60,1
+103,Engineering Physics,3,1,55,1
+104,Data Structures,4,2,54,1
+105,Digital Logic Design,5,2,48,1
+106,Object Oriented Concepts,6,2,52,1
+107,Computer Organization,7,3,50,1
+108,Discrete Mathematics,2,3,56,1
+109,Database Management Systems,8,3,58,1
+110,Operating Systems,9,4,55,1
+111,Computer Networks,10,4,52,1
+112,Design and Analysis of Algorithms,4,4,50,1
+113,Software Engineering,11,5,48,1
+114,Web Technologies,12,5,45,1
+115,Theory of Computation,13,5,47,1
+116,Compiler Design,13,6,42,1
+117,Artificial Intelligence,14,6,50,1
+118,Machine Learning,14,6,46,1
+119,Cloud Computing,15,7,44,1
+120,Cyber Security,16,7,48,1
+121,Data Mining,17,7,43,1
+122,Big Data Analytics,17,8,40,1
+123,Internet of Things,18,8,45,1
+124,Mobile Application Development,12,8,42,1
+125,Computer Graphics,19,9,38,1
+126,Probability and Statistics,20,9,55,1
+127,Linear Algebra,2,9,50,1
+128,Communication Skills,21,10,60,1
+129,Environmental Studies,22,10,60,1
+130,Professional Ethics,23,10,58,1
+131,Microprocessors,7,11,46,1
+132,Embedded Systems,18,11,40,1
+133,Advanced Java Concepts,6,11,48,1
+134,Information Security,16,12,44,1
+135,Distributed Systems,15,12,42,1
+136,Natural Language Processing,14,12,38,1
+137,Deep Learning,14,13,36,1
+138,Blockchain Technology,24,13,40,1
+139,Human Computer Interaction,11,13,45,1
+140,Project Management,23,14,50,1
+141,C Programming Lab,1,1,30,1
+142,Data Structures Lab,4,2,30,1
+143,DBMS Lab,8,3,30,1
+144,Networks Lab,10,4,28,1
+145,Operating Systems Lab,9,4,28,1
+146,AI and ML Lab,14,6,26,1
+147,Web Technology Lab,12,5,30,1
+148,IoT Lab,18,8,24,1
+149,Software Engineering Lab,11,5,30,1
+150,Major Project,25,14,32,1

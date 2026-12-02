@@ -1,0 +1,16 @@
+room_id,room_name,capacity
+1,Lecture Hall A,120
+2,Lecture Hall B,100
+3,Room 101,70
+4,Room 102,65
+5,Room 103,60
+6,Room 201,60
+7,Room 202,55
+8,Room 203,50
+9,Seminar Hall,80
+10,Tutorial Room 1,45
+11,Tutorial Room 2,45
+12,Computer Lab 1,35
+13,Computer Lab 2,35
+14,Networks Lab,30
+15,IoT Lab,30

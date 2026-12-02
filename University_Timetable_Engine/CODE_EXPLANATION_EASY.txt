@@ -1,0 +1,42 @@
+UNIVERSITY TIMETABLE ENGINE - EASY CODE EXPLANATION
+
+1. DATA
+   Course  = subject + faculty + group + students + duration
+   Room    = room name + capacity
+   Slot    = day + period
+   Assignment = one course connected to one room and one slot
+
+2. DEMO DATA
+   loadDemo() adds the 50 courses and 15 rooms.
+   makeSlots() creates 6 periods for each of 5 days = 30 weekly slots.
+
+3. GREEDY SCHEDULING
+   generateGreedy() processes courses one by one.
+   For each course it tries slots and rooms.
+   It accepts the first combination that has enough room capacity and no conflict.
+
+4. CONFLICT CHECK
+   conflict() prevents:
+   - same room at the same time
+   - same faculty at the same time
+   - same student group at the same time
+
+5. DAY-WISE VIEW
+   The timetable is generated for the whole week.
+   The View dropdown lets you display Whole Week, Monday, Tuesday, Wednesday,
+   Thursday, or Friday without changing the generated schedule.
+
+6. VALIDATION
+   validatePlan() checks the final schedule again for capacity and conflicts.
+
+7. CSV
+   exportCSV() saves the generated timetable in a spreadsheet-friendly CSV file.
+
+8. GUI
+   WinMain() starts the Windows program.
+   WndProc() handles button clicks and other Windows events.
+   WM_CREATE creates the controls.
+   WM_COMMAND handles the buttons/dropdown.
+
+VIVA ONE-LINER:
+"I generate one conflict-free weekly timetable using a greedy approach, and the day dropdown only filters that same timetable so I can show any individual day or the whole week."

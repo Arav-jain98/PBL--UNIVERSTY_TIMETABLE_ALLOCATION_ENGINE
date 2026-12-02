@@ -1,0 +1,30 @@
+UNIVERSITY TIMETABLE & CLASSROOM ALLOCATION ENGINE
+=================================================
+
+This project is written in C using the Windows Win32 API.
+
+DATASET INCLUDED
+- 50 synthetic courses/subjects
+- 25 faculty records
+- 14 student groups
+- 15 classrooms/labs
+- 30 weekly time slots (5 days x 6 periods)
+
+HOW TO COMPILE IN VS CODE / POWERSHELL
+1. Open this extracted project folder in VS Code.
+2. Open Terminal -> New Terminal.
+3. Run:
+   gcc src\main.c -o timetable.exe -mwindows -lcomctl32 -lcomdlg32 -lgdi32 -luser32
+4. Run:
+   .\timetable.exe
+
+GUI BUTTONS
+- Reload Demo Data: resets the expanded demonstration dataset.
+- View / Refresh Courses: refreshes the course table and shows confirmation.
+- Generate Timetable: runs greedy scheduling and fills the timetable table.
+- Validate: checks room capacity, room conflicts, faculty conflicts and student-group conflicts.
+- Export CSV: saves the generated timetable to a CSV file.
+- About: displays project/algorithm information.
+- Exit: closes the application.
+
+All demonstration records are synthetic and intended for academic project testing.
